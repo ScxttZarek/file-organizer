@@ -16,12 +16,15 @@ def organize(directory: Path, dry_run: bool = False) -> None:
 
     moved = 0
     for item in directory.iterdir():
-        if not item.is_file():
+        if item.is_symlink() or not item.is_file():
             continue
         suffix = item.suffix.lower().lstrip('.')
         if not suffix:
             suffix = "sem_extensao"
         target_dir = directory / suffix
+        if target_dir.is_symlink() or (target_dir.exists() and not target_dir.is_dir()):
+            print(f"Ignorando {item.name}: destino não é uma pasta segura.", file=sys.stderr)
+            continue
         target_path = target_dir / item.name
 
         if dry_run:
@@ -29,10 +32,10 @@ def organize(directory: Path, dry_run: bool = False) -> None:
             continue
 
         target_dir.mkdir(exist_ok=True)
-        if target_path.exists():
+        if (target_path.exists() or target_path.is_symlink()):
             stem = item.stem
             counter = 1
-            while target_path.exists():
+            while (target_path.exists() or target_path.is_symlink()):
                 target_path = target_dir / f"{stem}_{counter}{item.suffix}"
                 counter += 1
         shutil.move(str(item), str(target_path))
