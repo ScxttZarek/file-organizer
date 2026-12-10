@@ -1,8 +1,18 @@
+<div align="center">
+
+<img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o%20%C2%B7%20Arquivos-F97316?style=for-the-badge" alt="Automação · Arquivos">
+
 # File Organizer
+
+**Organização de arquivos por extensão com modo de simulação.**
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org/)
 
-Organiza arquivos de um diretório em subpastas por extensão.
+[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/file-organizer)
+
+</div>
+
+---
 
 ## 🚀 Funcionalidades
 
@@ -42,3 +52,7 @@ pasta/
 ## 📄 Licença
 
 MIT
+
+---
+
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
