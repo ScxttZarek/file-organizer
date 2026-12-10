@@ -40,8 +40,7 @@ def organize(directory: Path, dry_run: bool = False) -> None:
         moved += 1
 
     if not dry_run:
-        print(f"
-Total de arquivos movidos: {moved}")
+        print(f"\nTotal de arquivos movidos: {moved}")
 
 
 def main():
