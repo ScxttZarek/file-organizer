@@ -49,6 +49,12 @@ pasta/
       └── documento.pdf
 ```
 
+## ⚠️ Antes de organizar
+
+Execute primeiro com `--dry-run` e confira a lista de arquivos. Depois, repita o comando sem esse argumento apenas se concordar com a movimentação. Mantenha um backup dos arquivos importantes: o script move os arquivos em vez de copiá-los.
+
+O organizador atua somente nos arquivos do primeiro nível da pasta, não percorre subpastas, ignora links simbólicos de origem e recusa pastas de destino que sejam links simbólicos. Arquivos sem extensão vão para `sem_extensao`.
+
 ## 📄 Licença
 
 MIT
