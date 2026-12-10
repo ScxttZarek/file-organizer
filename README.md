@@ -8,7 +8,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org/)
 
-[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/file-organizer)
+[Portfólio de ScxttZarek](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/file-organizer)
 
 </div>
 
@@ -55,4 +55,4 @@ MIT
 
 ---
 
-<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">ScxttZarek</a></div>
